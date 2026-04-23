@@ -1,13 +1,10 @@
 #include <stdio.h>
-#include <stdbool.h>
-// not needed in C23
-int main(void) {
-    int y,x;
-    x=9;
-    if (x > 10)
-y += 17;
-else
-y += 37;
-
-printf("%d",y);
-}
+int main(){
+    char greet[78];
+    printf("enetr your name: ");
+    fgets(greet,77,stdin);
+    printf("hello: %s",greet);
+     printf("enter a letter: ");
+     char c = getchar();
+     printf("%c",c)
+;}
