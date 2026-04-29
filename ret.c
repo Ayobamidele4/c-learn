@@ -6,5 +6,5 @@ int main(){
     printf("hello: %s",greet);
      printf("enter a letter: ");
      char c = getchar();
-     printf("%c",c)
+     printf("%s",c);
 ;}
